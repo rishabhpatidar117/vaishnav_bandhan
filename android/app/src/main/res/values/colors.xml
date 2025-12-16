@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="notification_accent_color">#C31A1A</color>
+    <!-- <color name="notification_accent_color">#FF00AABB</color> -->
+ </resources>

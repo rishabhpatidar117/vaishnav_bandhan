@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "910821455765",
+    "project_id": "vaishnavbandhan-d8164",
+    "storage_bucket": "vaishnavbandhan-d8164.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910821455765:android:2ab5c74b451e61f94e289c",
+        "android_client_info": {
+          "package_name": "com.busdekho.vaishnavBandhan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0p0W0C220dRTGy_Rrzv56EYgz-mYqOoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910821455765:android:dd9bb6d56fc592f74e289c",
+        "android_client_info": {
+          "package_name": "com.example.firebase_fcm_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0p0W0C220dRTGy_Rrzv56EYgz-mYqOoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
